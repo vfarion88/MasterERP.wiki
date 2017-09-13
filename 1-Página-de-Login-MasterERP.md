@@ -1,2 +1,4 @@
   A página de login do MasterERP consiste em uma tela interativa onde você após passar pela análise e cadastro, recebe seu login e uma senha padrão onde permite realizar o primeiro acesso a nossa página, porém ao primeiro acesso tem a necessidade de alterar a sua senha padrão por uma de seu interesse e gosto.
   Caso haja esquecimento da senha possuímos a opção para que a mesma seja reinicializada, onde a senha será enviada para o e-mail cadastrado em nosso sistema e apos o recebimento lhe permita o acesso novamente.
+
+![](https://github.com/vfarion88/MasterERP/blob/master/_imagens/pagina_login.png)
